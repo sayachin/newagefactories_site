@@ -129,7 +129,7 @@ class RiderPhonePreview extends StatelessWidget {
             child: Row(
               children: [
                 Image.asset(
-                  'assets/images/ojra_wordmark.png',
+                  'assets/images/rider_icon.png',
                   height: 17,
                   fit: BoxFit.contain,
                 ),
@@ -552,7 +552,7 @@ class DriverPhonePreview extends StatelessWidget {
             child: Row(
               children: [
                 Image.asset(
-                  'assets/images/ojra_wordmark.png',
+                  'assets/images/driver_icon.png',
                   height: 17,
                   fit: BoxFit.contain,
                 ),

@@ -748,7 +748,7 @@ class _ProductCard extends StatelessWidget {
                   ],
                 ),
                 child: Image.asset(
-                  'assets/images/ojra_wordmark.png',
+                  'assets/images/rider_icon.png',
                   fit: BoxFit.contain,
                   semanticLabel: 'Ojra',
                 ),
